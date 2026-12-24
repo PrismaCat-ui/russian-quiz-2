@@ -1,0 +1,1303 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4efe6">
+<title>Тест по русскому языку — вариант 2: 15 заданий с разбором</title>
+<meta name="description" content="Второй вариант пробного теста по русскому языку: 15 новых заданий с проверкой, разбором ошибок и правилом после каждого ответа.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Насколько крепок твой русский? Вариант 2">
+<meta property="og:description" content="Второй вариант теста: 15 заданий по русскому языку и правило после каждого ответа. Попробуй пройти!">
+<meta property="og:url" content="https://prismacat-ui.github.io/russian-quiz-2/">
+<meta property="og:image" content="https://prismacat-ui.github.io/russian-quiz-2/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='18' fill='%23221c18'/><text x='32' y='42' font-family='Georgia,serif' font-size='28' text-anchor='middle' fill='%23fffdf8'>РЯ</text></svg>">
+<style>
+:root{
+  --bg:#f4efe6;
+  --paper:#fffdf8;
+  --ink:#221c18;
+  --muted:#756b62;
+  --line:rgba(120,90,60,.16);
+  --accent:#8a2f4b;
+  --accent-dark:#6d2039;
+  --accent-soft:#f7e8ee;
+  --green:#277a4b;
+  --green-soft:#eef8f1;
+  --red:#b83a3a;
+  --red-soft:#fceeee;
+  --serif:Georgia,"Iowan Old Style","Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --shadow:0 24px 60px -28px rgba(60,38,25,.38),0 2px 8px rgba(60,38,25,.06);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;min-height:100vh;font-family:var(--sans);color:var(--ink);background:var(--bg);
+  line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden;position:relative;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
+  background:
+    radial-gradient(900px 520px at 88% -8%,rgba(240,206,190,.88),transparent 62%),
+    radial-gradient(760px 540px at -12% 12%,rgba(222,209,235,.82),transparent 60%),
+    radial-gradient(760px 540px at 55% 108%,rgba(238,224,198,.92),transparent 62%),
+    var(--bg);
+}
+body::after{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.28;
+  background-image:radial-gradient(rgba(90,65,45,.11) .7px,transparent .7px);background-size:18px 18px;
+}
+button{font-family:inherit}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.hidden{display:none!important}
+.wrap{max-width:780px;margin:0 auto;padding:22px 18px 64px;width:100%}
+
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:22px;min-height:42px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:1.05rem;color:var(--ink)}
+.brand-mark{
+  width:38px;height:38px;border-radius:12px;background:var(--ink);color:#fbf6ee;
+  display:grid;place-items:center;font-family:var(--serif);font-size:.86rem;font-weight:700;
+  box-shadow:0 6px 14px -8px rgba(34,28,24,.7);letter-spacing:.01em;
+}
+.timer{
+  display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border-radius:999px;
+  background:rgba(255,253,248,.75);border:1px solid var(--line);font-size:.86rem;
+  font-variant-numeric:tabular-nums;color:var(--muted);backdrop-filter:blur(6px);
+}
+.timer svg{width:15px;height:15px;flex:0 0 auto}
+
+.screen{display:none}
+.screen.active{display:block;animation:screenIn .35s ease both}
+.paper{
+  background:linear-gradient(180deg,rgba(255,253,249,.98),rgba(255,252,246,.96));
+  border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);backdrop-filter:blur(8px);
+}
+
+.hero{padding:clamp(24px,5vw,46px);position:relative;overflow:hidden}
+.hero::after{
+  content:"";position:absolute;width:280px;height:280px;right:-110px;top:-130px;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,rgba(232,186,201,.6),rgba(232,186,201,0) 70%);pointer-events:none;
+}
+.hero>*{position:relative;z-index:1}
+.hero-top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+.eyebrow{
+  display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent);line-height:1.6;
+}
+.stamp{
+  flex:0 0 auto;width:60px;height:60px;border-radius:50%;border:1.5px solid rgba(138,47,75,.65);
+  color:var(--accent);font-family:var(--serif);font-size:1.42rem;display:grid;place-items:center;
+  transform:rotate(9deg);position:relative;background:rgba(255,253,249,.6);
+}
+.stamp::before{content:"";position:absolute;inset:4px;border-radius:50%;border:1px dashed rgba(138,47,75,.42)}
+.hero h1{
+  font-family:var(--serif);font-weight:600;font-size:clamp(2.05rem,6.2vw,3.35rem);line-height:1.06;
+  letter-spacing:-.02em;margin:20px 0 16px;color:var(--ink);
+}
+.hero h1 em{font-style:italic;color:var(--accent);font-weight:600}
+.lead{font-size:clamp(1rem,2.4vw,1.08rem);line-height:1.65;color:var(--muted);margin:0 0 26px;max-width:56ch}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 26px}
+.fact{
+  padding:14px 10px 12px;border-radius:16px;background:rgba(244,238,229,.72);
+  border:1px solid rgba(120,90,60,.12);text-align:center;
+}
+.fact strong{display:block;font-family:var(--serif);font-weight:600;font-size:1.55rem;line-height:1.1;color:var(--ink)}
+.fact span{display:block;margin-top:3px;font-size:.78rem;letter-spacing:.04em;color:var(--muted)}
+.hero-note{margin:14px 0 0;text-align:center;font-size:.82rem;color:var(--muted)}
+
+.btn{
+  appearance:none;-webkit-appearance:none;border:0;width:100%;min-height:54px;padding:15px 20px;
+  border-radius:16px;font-size:1.02rem;font-weight:600;letter-spacing:.01em;cursor:pointer;
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  transition:transform .15s ease,box-shadow .2s ease,background-color .2s ease,opacity .2s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.btn-accent{background:var(--accent);color:#fff;box-shadow:0 16px 28px -16px rgba(138,47,75,.75)}
+.btn-accent:hover:not(:disabled){background:var(--accent-dark);transform:translateY(-1px)}
+.btn-accent:active:not(:disabled){transform:translateY(0)}
+.btn:disabled{opacity:.38;cursor:not-allowed;box-shadow:none}
+.btn-arrow{font-size:1.1em;transition:transform .2s ease}
+.btn:hover:not(:disabled) .btn-arrow{transform:translateX(3px)}
+.btn-outline{background:transparent;color:var(--ink);border:1.5px solid rgba(34,28,24,.22);box-shadow:none}
+.btn-outline:hover{background:rgba(34,28,24,.05);transform:translateY(-1px)}
+
+.quiz-head{margin:0 4px 14px}
+.quiz-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:.84rem;color:var(--muted);margin-bottom:9px;letter-spacing:.02em}
+#qCounter{font-weight:600;color:var(--ink)}
+.progress{height:6px;border-radius:999px;background:rgba(120,90,60,.14);overflow:hidden}
+.progress-fill{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--accent),#c06a86);transition:width .45s cubic-bezier(.22,1,.36,1)}
+
+.question-card{padding:clamp(20px,4.2vw,36px)}
+.question-card.swap{animation:qIn .32s ease both}
+.q-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.topic-tag{
+  font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);
+  background:var(--accent-soft);padding:6px 10px;border-radius:999px;line-height:1.15;
+}
+.q-index{font-family:var(--serif);font-style:italic;font-size:1.05rem;color:#a39486;white-space:nowrap}
+.q-prompt{
+  font-family:var(--serif);font-weight:600;font-size:clamp(1.26rem,3.4vw,1.55rem);line-height:1.4;
+  letter-spacing:-.005em;margin:0;color:var(--ink);
+}
+.prompt-cont{display:inline-block;font-style:italic;font-weight:500;color:#4a4038;margin-top:4px}
+.q-hint{margin:9px 0 0;font-size:.84rem;color:var(--muted);line-height:1.55}
+
+.passage{
+  margin:0 0 18px;padding:16px 17px 15px;border-radius:16px;background:#f7f1e8;
+  border:1px solid rgba(120,90,60,.13);border-left:3px solid #d6a8b6;
+}
+.passage-label{font-size:.66rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#9a7f6a;margin-bottom:8px}
+.passage-text{font-size:.95rem;line-height:1.78;color:#3c342e}
+.snum{display:inline-block;font-family:var(--serif);font-style:italic;font-size:.88em;color:var(--accent);margin-right:3px;font-weight:600}
+.gap{display:inline-block;min-width:46px;border-bottom:1.5px solid #bca58e;color:transparent;line-height:1;user-select:none}
+.digits-passage{margin-top:16px;margin-bottom:0}
+.digits-text{font-size:1.02rem;line-height:2.2;color:#322b26}
+.pos-mark{
+  appearance:none;-webkit-appearance:none;display:inline-flex;align-items:center;justify-content:center;
+  width:27px;height:27px;padding:0;margin:0 2px;border-radius:8px;border:1.5px solid #d4c2af;
+  background:#fffdf9;color:#8a7765;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-size:.72rem;font-weight:700;line-height:1;cursor:pointer;vertical-align:2px;
+  transition:transform .15s ease,background-color .15s ease,border-color .15s ease,color .15s ease,box-shadow .15s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.pos-mark:not(.selected):not(:disabled):hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
+.pos-mark.selected{
+  background:var(--accent);border-color:var(--accent);color:#fff;
+  box-shadow:0 5px 10px -6px rgba(138,47,75,.7);transform:translateY(-1px);
+}
+.pos-mark:disabled{cursor:default}
+.pos-mark.is-correct{background:var(--green);border-color:var(--green);color:#fff;box-shadow:none;transform:none}
+.pos-mark.is-wrong{background:var(--red);border-color:var(--red);color:#fff;box-shadow:none;transform:none}
+
+.fill-legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.fill-legend span{
+  display:inline-flex;align-items:center;padding:6px 11px;border-radius:999px;
+  background:var(--accent-soft);color:var(--accent);font-size:.79rem;font-weight:600;letter-spacing:.01em;
+}
+.fill-flow{
+  margin-top:14px;padding:16px 17px 15px;border-radius:16px;background:#f7f1e8;
+  border:1px solid rgba(120,90,60,.13);border-left:3px solid #d6a8b6;
+  font-family:var(--serif);font-size:1.09rem;line-height:2.16;color:#2f2823;
+}
+.fill-flow.dense{font-size:1.03rem;line-height:2.02;padding:14px 15px}
+.fill-token{display:inline-block;white-space:nowrap}
+.fill-slot{
+  appearance:none;-webkit-appearance:none;display:inline-flex;align-items:center;justify-content:center;
+  min-width:30px;height:30px;padding:0 6px;margin:0 2px;border-radius:9px;border:1.5px dashed #cdb8a2;
+  background:#fffdf9;color:var(--accent);font-family:var(--sans);font-size:.85rem;font-weight:700;line-height:1;
+  cursor:pointer;vertical-align:1px;letter-spacing:.01em;
+  transition:transform .15s ease,background-color .15s ease,border-color .15s ease,color .15s ease,box-shadow .15s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.fill-slot:not(.is-set):not(:disabled):hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
+.fill-slot.is-set{background:var(--accent);border-style:solid;border-color:var(--accent);color:#fff;box-shadow:0 5px 10px -6px rgba(138,47,75,.65)}
+.fill-slot:disabled{cursor:default}
+.fill-slot.is-correct{background:var(--green);border:1.5px solid var(--green);color:#fff;box-shadow:none;transform:none}
+.fill-slot.is-wrong{background:var(--red);border:1.5px solid var(--red);color:#fff;box-shadow:none;transform:none}
+.fill-progress{margin-top:10px;font-size:.82rem;color:var(--muted)}
+.fill-progress b{color:var(--accent);font-weight:700}
+
+.options{display:flex;flex-direction:column;gap:10px;margin-top:20px}
+.option{
+  appearance:none;-webkit-appearance:none;display:flex;align-items:flex-start;gap:12px;width:100%;
+  text-align:left;padding:13px 14px;border-radius:14px;border:1.5px solid #e6dccd;
+  background:#fffefa;color:var(--ink);font-size:1rem;line-height:1.48;cursor:pointer;
+  transition:border-color .15s ease,background-color .15s ease,transform .15s ease,box-shadow .15s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.option:not(.selected):not(:disabled):hover{border-color:#cfa7b5;background:#fdf7f9;transform:translateY(-1px)}
+.option:active:not(:disabled){transform:translateY(0)}
+.option.selected{border-color:var(--accent);background:var(--accent-soft);box-shadow:0 0 0 3px rgba(138,47,75,.10)}
+.option:disabled{cursor:default}
+.opt-mark{
+  flex:0 0 auto;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;
+  font-size:.79rem;font-weight:700;background:#f1eae0;color:#7a6c60;transition:background-color .15s ease,color .15s ease,border-color .15s ease;
+}
+.is-multi .opt-mark{border-radius:9px}
+.option.selected .opt-mark{background:var(--accent);color:#fff}
+.opt-body{flex:1;min-width:0;padding-top:2px}
+.opt-body b{font-weight:700;letter-spacing:.015em;color:var(--ink)}
+.opt-status{margin-left:auto;padding:3px 0 0 4px;font-weight:700;font-size:.9rem;line-height:1.3;flex:0 0 auto}
+.option.correct{border-color:#7db595;background:var(--green-soft);box-shadow:none}
+.option.correct .opt-mark{background:var(--green);color:#fff}
+.option.correct .opt-status{color:var(--green)}
+.option.correct.missed{border-style:dashed;background:#f5fbf7}
+.option.wrong{border-color:#df9f9b;background:var(--red-soft);box-shadow:none}
+.option.wrong .opt-mark{background:var(--red);color:#fff}
+.option.wrong .opt-status{color:var(--red)}
+
+.feedback{
+  display:flex;gap:12px;margin-top:18px;padding:15px 16px;border-radius:16px;border:1px solid;
+  animation:fadeUp .3s ease both;
+}
+.feedback.ok{background:#f0f8f2;border-color:#b9d9c4}
+.feedback.bad{background:#fcf0ef;border-color:#ecc6c2}
+.fb-icon{
+  flex:0 0 auto;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;
+  color:#fff;font-size:.8rem;font-weight:700;margin-top:1px;
+}
+.feedback.ok .fb-icon{background:var(--green)}
+.feedback.bad .fb-icon{background:var(--red)}
+.fb-body{min-width:0;flex:1}
+.fb-title{font-weight:700;font-size:.98rem;margin-bottom:2px;letter-spacing:.01em}
+.feedback.ok .fb-title{color:#1f5c39}
+.feedback.bad .fb-title{color:#8f2c2c}
+.fb-answer{font-size:.84rem;color:var(--muted);margin:3px 0 7px;line-height:1.5}
+.fb-text{font-size:.93rem;line-height:1.6;color:#3a332d}
+.fb-text b{font-weight:700;color:var(--ink)}
+.fb-corrections{
+  margin:10px 0;padding:11px 12px;border-radius:12px;background:rgba(255,255,255,.72);
+  border:1px solid rgba(120,90,60,.14);max-height:236px;overflow:auto;
+}
+.fb-corrections-title{font-size:.64rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--red);margin-bottom:5px}
+.corr-item{font-size:.88rem;line-height:1.8;color:#3a332d;padding:2px 0;overflow-wrap:anywhere}
+.corr-item + .corr-item{border-top:1px dashed rgba(120,90,60,.14)}
+.corr-wrong{color:#8f2c2c}
+.corr-right{color:#1f5c39;font-weight:600}
+.corr-gap{display:inline-block;padding:0 3px;border-radius:4px;font-weight:700;background:rgba(184,58,58,.12);color:var(--red)}
+.corr-right .corr-gap{background:rgba(39,122,75,.12);color:var(--green)}
+.corr-arrow{color:var(--muted);margin:0 5px}
+.fb-rule{
+  margin-top:10px;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.64);
+  border:1px solid rgba(120,90,60,.14);font-size:.88rem;line-height:1.58;color:#3a332d;
+}
+.fb-rule-label{
+  display:block;font-size:.64rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:3px;
+}
+.feedback.ok .fb-rule-label{color:var(--green)}
+.fb-rule b{font-weight:700;color:var(--ink)}
+.actions{margin-top:18px}
+
+.result-card{padding:clamp(22px,4.6vw,40px);position:relative;overflow:hidden}
+.result-card::before{
+  content:"";position:absolute;top:-130px;right:-110px;width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle at 40% 40%,rgba(232,186,201,.5),rgba(232,186,201,0) 70%);pointer-events:none;
+}
+.result-card>*{position:relative;z-index:1}
+.result-card h1{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,5.6vw,2.9rem);letter-spacing:-.02em;line-height:1.08;margin:12px 0 8px}
+.result-sub{margin:0 0 26px;color:var(--muted);font-size:1rem;line-height:1.62;max-width:52ch}
+.result-hero{display:flex;align-items:center;gap:clamp(18px,4vw,34px);flex-wrap:wrap;margin-bottom:24px}
+.ring-wrap{position:relative;width:142px;height:142px;flex:0 0 auto}
+.ring{width:100%;height:100%;transform:rotate(-90deg);display:block}
+.ring circle{fill:none;stroke-width:10}
+.ring-bg{stroke:#eee5d8}
+.ring-fg{stroke:var(--accent);stroke-linecap:round;transition:stroke-dashoffset 1.2s cubic-bezier(.22,1,.36,1)}
+.ring-label{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1}
+.ring-label strong{font-family:var(--serif);font-size:2.5rem;font-weight:600;color:var(--ink);letter-spacing:-.03em}
+.ring-label span{margin-top:5px;font-size:.76rem;color:var(--muted);letter-spacing:.04em}
+.result-stats{display:flex;flex-direction:column;gap:2px;min-width:190px;flex:1}
+.stat{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:9px 0;border-bottom:1px dashed rgba(120,90,60,.2)}
+.stat:last-child{border-bottom:0}
+.stat span{font-size:.86rem;color:var(--muted)}
+.stat strong{font-family:var(--serif);font-size:1.18rem;font-weight:600;color:var(--ink);white-space:nowrap}
+
+.breakdown{display:flex;flex-direction:column;gap:13px;padding:18px;border-radius:18px;background:#f7f1e8;border:1px solid rgba(120,90,60,.13);margin-bottom:22px}
+.bd-row{display:flex;flex-direction:column;gap:6px}
+.bd-head{display:flex;justify-content:space-between;gap:10px;font-size:.86rem}
+.bd-head span:first-child{font-weight:600;color:var(--ink)}
+.bd-head span:last-child{color:var(--muted);font-variant-numeric:tabular-nums}
+.bd-track{height:7px;border-radius:99px;background:#e9dfd1;overflow:hidden}
+.bd-fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--accent),#c06a86);transition:width .9s cubic-bezier(.22,1,.36,1)}
+
+.result-actions{display:flex;flex-direction:column;gap:10px}
+.review{margin-top:20px;border-top:1px solid rgba(120,90,60,.14);padding-top:16px}
+.review summary{
+  cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  font-weight:600;font-size:.95rem;color:var(--ink);padding:4px 0;-webkit-tap-highlight-color:transparent;
+}
+.review summary::-webkit-details-marker{display:none}
+.review summary::after{
+  content:"+";width:26px;height:26px;border-radius:50%;background:#f0e7da;display:grid;place-items:center;
+  color:var(--accent);font-size:1.1rem;font-weight:500;flex:0 0 auto;transition:transform .2s ease;
+}
+.review[open] summary::after{transform:rotate(45deg)}
+.review-list{display:flex;flex-direction:column;gap:12px;margin-top:14px}
+.rv-item{padding:13px 14px;border-radius:14px;border:1px solid rgba(120,90,60,.14);background:#fbf7f1}
+.rv-item.ok{border-left:3px solid var(--green)}
+.rv-item.bad{border-left:3px solid var(--red)}
+.rv-head{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.rv-num{font-family:var(--serif);font-style:italic;color:var(--muted);font-size:.9rem}
+.rv-title{font-weight:700;font-size:.9rem;color:var(--ink)}
+.rv-mark{margin-left:auto;font-weight:700;font-size:.85rem}
+.rv-item.ok .rv-mark{color:var(--green)}
+.rv-item.bad .rv-mark{color:var(--red)}
+.rv-answer{font-size:.82rem;color:var(--muted);margin-bottom:5px;line-height:1.6;overflow-wrap:anywhere}
+.rv-answer b{color:var(--ink);font-weight:600}
+.rv-answer .ans-letter{color:var(--accent);font-weight:700}
+.rv-exp{font-size:.86rem;line-height:1.58;color:#3d352e}
+.rv-exp b{font-weight:700}
+.rv-rule{margin-top:8px;padding:9px 11px;border-radius:11px;background:#f4eee5;border:1px solid rgba(120,90,60,.12);font-size:.83rem;line-height:1.56;color:#3d352e}
+.rv-rule-label{display:block;font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:2px}
+.rv-rule b{font-weight:700;color:var(--ink)}
+
+#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:99;display:none}
+
+@keyframes screenIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes qIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+@media (min-width:640px){
+  .result-actions{flex-direction:row}
+  .result-actions .btn{flex:1}
+}
+@media (max-width:480px){
+  .wrap{padding:16px 14px 48px}
+  .topbar{margin-bottom:18px}
+  .paper{border-radius:22px}
+  .hero{padding:24px 20px 22px}
+  .question-card{padding:20px 16px 18px}
+  .result-card{padding:22px 18px}
+  .facts{gap:8px}
+  .fact{padding:12px 6px 10px}
+  .fact strong{font-size:1.35rem}
+  .opt-mark{width:26px;height:26px;font-size:.76rem}
+  .option{padding:12px;gap:10px;font-size:.97rem}
+  .result-hero{gap:18px}
+  .ring-wrap{width:124px;height:124px;margin:0 auto}
+  .ring-label strong{font-size:2.15rem}
+  .result-stats{width:100%;min-width:0}
+  .digits-text{font-size:.98rem;line-height:2.3}
+  .pos-mark{width:29px;height:29px;margin:0 2px}
+  .passage{padding:14px 14px 13px}
+  .fill-flow{font-size:1.02rem;line-height:2.14;padding:14px 13px}
+  .fill-flow.dense{font-size:.97rem;line-height:2.04;padding:12px 12px}
+  .fill-slot{min-width:29px;height:29px;font-size:.82rem;padding:0 5px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">РЯ</span><span>Русский язык</span></div>
+    <div id="timer" class="timer hidden" aria-label="Время прохождения">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 1.5"/><path d="M9 2h6"/></svg>
+      <span id="timerValue">00:00</span>
+    </div>
+  </header>
+
+  <main>
+    <section id="screen-start" class="screen active">
+      <div class="paper hero">
+        <div class="hero-top">
+          <span class="eyebrow">Пробный тест · русский язык · вариант 2</span>
+          <span class="stamp" aria-hidden="true">15</span>
+        </div>
+        <h1>Насколько крепок твой <em>русский?</em></h1>
+        <p class="lead">Второй вариант пробного теста: 15 новых заданий — ударения, паронимы, грамматика, орфография, пунктуация и работа с текстом. Те же типы заданий, но другие варианты ответов.</p>
+        <div class="facts" aria-label="Параметры теста">
+          <div class="fact"><strong>15</strong><span>заданий</span></div>
+          <div class="fact"><strong>≈20</strong><span>минут</span></div>
+          <div class="fact"><strong>4</strong><span>блока</span></div>
+        </div>
+        <button type="button" id="startBtn" class="btn btn-accent">Начать тест <span class="btn-arrow" aria-hidden="true">→</span></button>
+        <p class="hero-note">Ошибаться можно — после каждого задания появится правило, почему так.<br><a href="https://prismacat-ui.github.io/russian-quiz/" style="color:var(--accent)">Первый вариант теста →</a></p>
+      </div>
+    </section>
+
+    <section id="screen-quiz" class="screen">
+      <div class="quiz-head">
+        <div class="quiz-meta"><span id="qCounter">Вопрос 1 из 15</span><span id="qTopicMeta">Нормы речи</span></div>
+        <div class="progress" role="progressbar" aria-label="Прогресс теста" aria-valuemin="0" aria-valuemax="15" aria-valuenow="0" id="progressBar"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+      <article class="paper question-card" id="questionCard"></article>
+    </section>
+
+    <section id="screen-result" class="screen">
+      <article class="paper result-card">
+        <div class="eyebrow">Результат</div>
+        <h1 id="verdictTitle">Отлично!</h1>
+        <p class="result-sub" id="verdictSub"></p>
+        <div class="result-hero">
+          <div class="ring-wrap">
+            <svg class="ring" viewBox="0 0 120 120" aria-hidden="true">
+              <circle class="ring-bg" cx="60" cy="60" r="52"></circle>
+              <circle class="ring-fg" id="ringFg" cx="60" cy="60" r="52"></circle>
+            </svg>
+            <div class="ring-label"><strong id="ringScore">0</strong><span>из 15</span></div>
+          </div>
+          <div class="result-stats">
+            <div class="stat"><span>Верных ответов</span><strong id="statCorrect">0 из 15</strong></div>
+            <div class="stat"><span>Процент</span><strong id="statPct">0%</strong></div>
+            <div class="stat"><span>Время</span><strong id="statTime">00:00</strong></div>
+          </div>
+        </div>
+        <div class="breakdown" id="breakdown" aria-label="Результаты по блокам"></div>
+        <div class="result-actions">
+          <button type="button" class="btn btn-accent" id="retryBtn">Пройти ещё раз</button>
+          <button type="button" class="btn btn-outline" id="shareBtn">Поделиться результатом</button>
+        </div>
+        <details class="review" id="review">
+          <summary>Разбор всех заданий</summary>
+          <div class="review-list" id="reviewList"></div>
+        </details>
+      </article>
+    </section>
+  </main>
+</div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<script>
+(function(){
+  'use strict';
+
+  const NUM = ['1','2','3','4','5','6'];
+  const RING_C = 2 * Math.PI * 52;
+
+  const TOPICS = [
+    { key:'norms', name:'Нормы речи' },
+    { key:'punct', name:'Пунктуация' },
+    { key:'spell', name:'Орфография' },
+    { key:'reading', name:'Работа с текстом' }
+  ];
+
+  const pm = (n) => `<button type="button" class="pos-mark" data-pos="${n}" aria-label="Позиция ${n}">${n}</button>`;
+
+  const READING_TEXT = `<span class="snum">(1)</span>В конце XIX века в Чикаго и Нью-Йорке начали возводить многоэтажные здания, которые вскоре назвали небоскрёбами. <span class="snum">(2)</span>До этого дома строили из кирпича и камня: стены не выдерживали собственной тяжести, если здание поднималось выше пяти-шести этажей. <span class="snum">(3)</span>Земля в центре городов дорожала: строители были вынуждены искать новые решения, хотя кирпичные стены по-прежнему считались надёжным материалом. <span class="snum">(4)</span>В 1885 году в Чикаго построили первый каркасный небоскрёб: его держал лёгкий стальной каркас, а стены лишь заполняли промежутки между балками. <span class="snum">(5)</span> <span class="gap" aria-label="пропуск">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> высота зданий стремительно росла: к началу XX века небоскрёбы уже достигали ста метров и начали появляться в других странах. <span class="snum">(6)</span>У высоких зданий нашлись и противники: они считали, что огромные дома лишают улицы света и портят облик старых городов.`;
+
+  const RADIO_TEXT = `Промышленные стоки, попадающие в водоёмы, могут надолго ухудшить качество воды и погубить речных обитателей. Поэтому на многих предприятиях воду очищают до того, как она попадёт в реку или озеро. Очистка проходит в несколько этапов: сначала воду освобождают от твёрдых примесей, а затем обезвреживают растворённые в ней вредные вещества.`;
+
+  const QUESTIONS = [
+    {
+      topic:'norms', tag:'Орфоэпия', title:'Ударение',
+      type:'single',
+      prompt:'В каком слове допущена ошибка в постановке ударения: неверно выделена буква, обозначающая ударный гласный звук?',
+      options:['вероисповЕдание','облегчИть','тортЫ','цепОчка'],
+      answer:2,
+      explanation:'Правильно: <b>тОрты</b>. В словах вероисповЕдание, облегчИть, цепОчка ударение поставлено верно.',
+      rule:'В слове «торты» ударение падает на первый слог: тОрты, тОртов, тОртам. Запомните также: вероисповЕдание, облегчИть, цепОчка. В глаголах с корнем -легч- ударение ставится на -ить: облегчИть, облегчИт.'
+    },
+    {
+      topic:'norms', tag:'Лексика · паронимы', title:'Паронимы',
+      type:'single',
+      prompt:'В каком варианте ответа выделенное слово употреблено неверно?',
+      options:[
+        'В автобусе объявили, что <b>ОПЛАТА</b> за проезд производится при входе в салон.',
+        'В кассе спортивного комплекса можно купить <b>АБОНЕМЕНТ</b> в бассейн на всё лето.',
+        'Человек, не знающий истории родной страны, — настоящий <b>НЕВЕЖДА</b>.',
+        'На улице похолодало, поэтому <b>НАДЕНЬ</b> тёплый свитер и шапку.'
+      ],
+      answer:0,
+      explanation:'В варианте 1 нарушена лексическая сочетаемость: правильно «оплата проезда» или «плата за проезд». Остальные сочетания верны: абонемент в бассейн, настоящий невежда (малообразованный человек), надеть свитер (на себя).',
+      rule:'Паронимы — однокоренные слова, близкие по звучанию, но разные по значению: абонемент (право пользоваться услугой) — абонент (тот, кто пользуется); невежда (малообразованный человек) — невежа (невоспитанный человек); надеть (что-то на себя) — одеть (кого-то). Запомните управление: оплатить (что?) проезд — оплата (чего?) проезда — плата (за что?) за проезд.'
+    },
+    {
+      topic:'norms', tag:'Грамматика', title:'Деепричастный оборот',
+      type:'single',
+      prompt:'Укажите грамматически правильное продолжение предложения.<br><span class="prompt-cont">Подходя к лесу,</span>',
+      options:[
+        'мне стало прохладно.',
+        'нас встретил запах грибов и прелой листвы.',
+        'мы услышали пение птиц и увидели узкую тропинку.',
+        'начало быстро темнеть.'
+      ],
+      answer:2,
+      explanation:'Деепричастие «подходя» и сказуемые «услышали», «увидели» должны относиться к одному действующему лицу. Здесь это «мы»: мы подходили к лесу, мы услышали пение птиц и увидели тропинку. В вариантах 1 и 4 нет подлежащего (безличные предложения), а в варианте 2 действие «подходить» приписывается запаху.',
+      rule:'Деепричастный оборот обозначает добавочное действие того же лица, которое выполняет основное действие (сказуемое). Если подлежащего нет или действие выполняет другое лицо, деепричастный оборот употребить нельзя.'
+    },
+    {
+      topic:'norms', tag:'Синтаксические нормы', title:'Грамматическая ошибка',
+      type:'single',
+      prompt:'Укажите предложение с грамматической ошибкой (с нарушением синтаксической нормы).',
+      options:[
+        'По окончании школы выпускники подают документы в выбранные вузы.',
+        'По приезду в Москву мы сразу отправились на Красную площадь.',
+        'Согласно расписанию поезд останавливается на станции всего на две минуты.',
+        'Те, кто внимательно слушает объяснение, быстро справляются с трудными заданиями.'
+      ],
+      answer:1,
+      explanation:'Ошибка в предложении 2: производный предлог «по» в значении «после» требует предложного падежа. Правильно: «По приезд<b>е</b> в Москву…». В остальных предложениях нормы соблюдены: по окончании (после окончания), согласно расписанию (дат. п.), те, кто слушает, справляются (сказуемое при «те» ставится во множественном числе).',
+      rule:'Производные предлоги «по приезде», «по окончании», «по возвращении», «по прибытии» в значении «после» требуют предложного падежа: по приезде, по окончании. Предлоги «согласно», «благодаря», «вопреки» употребляются с дательным падежом: согласно расписанию. В конструкции «те, кто…» глагол-сказуемое при «те» ставится во множественном числе, а при «кто» — в единственном.'
+    },
+    {
+      topic:'punct', tag:'Пунктуация', title:'Одна запятая',
+      type:'multi',
+      prompt:'Укажите предложения, в которых нужно поставить ОДНУ запятую. Запишите номера этих предложений.',
+      options:[
+        'Солнце уже скрылось за горизонтом и на небе зажглись первые звёзды.',
+        'Ветер сорвал с деревьев последние листья и закружил их в воздухе.',
+        'Он был и умён и талантлив и трудолюбив.',
+        'Море и небо соединились в единую синюю даль.',
+        'В музее можно увидеть как старинные картины так и современные скульптуры.'
+      ],
+      answer:[0,4],
+      explanation:'Одна запятая нужна в предложениях 1 и 5. В 1-м запятая разделяет части сложносочинённого предложения перед союзом «и»: «Солнце уже скрылось за горизонтом, и на небе зажглись первые звёзды». В 5-м она ставится перед второй частью двойного союза «как…, так и»: «…как старинные картины, так и современные скульптуры». В 3-м нужны две запятые: «Он был и умён, и талантлив, и трудолюбив». В 2-м и 4-м запятых нет.',
+      rule:'В сложносочинённом предложении перед одиночным союзом «и» ставится запятая. Одиночный союз «и» между однородными членами (сорвал и закружил; море и небо) запятой не отделяется. При повторяющемся союзе «и» между однородными членами запятые ставятся перед каждым повторяющимся союзом: и умён, и талантлив, и трудолюбив. В двойном союзе «как…, так и» запятая ставится перед второй частью — перед «так и».'
+    },
+    {
+      topic:'spell', tag:'Орфография · приставки', title:'ПРЕ- и ПРИ-',
+      type:'fill',
+      prompt:'Вставьте пропущенные буквы, разделите слова на 2 столбика.',
+      hint:'Нажимай на пропуск, чтобы выбрать букву: е → и. «е» — приставка ПРЕ-, «и» — ПРИ-. Задание засчитывается, только если все слова распределены верно.',
+      legend:['ПРЕ- → е','ПРИ- → и'],
+      variants:['е','и'],
+      items:[
+        { t:'Пр{}вокзальный', a:'и' },
+        { t:'пр{}увеличить', a:'е' },
+        { t:'пр{}града', a:'е' },
+        { t:'пр{}шить пуговицу', a:'и' },
+        { t:'пр{}мудрый', a:'е' },
+        { t:'пр{}школьный', a:'и' },
+        { t:'пр{}хорошенький', a:'е' },
+        { t:'пр{}открыть дверь', a:'и' },
+        { t:'пр{}морский', a:'и' },
+        { t:'пр{}клеить', a:'и' },
+        { t:'пр{}образиться', a:'е' },
+        { t:'пр{}градить дорогу', a:'е' },
+        { t:'пр{}задуматься', a:'и' },
+        { t:'пр{}одолеть', a:'е' }
+      ],
+      explanation:'С ПРЕ-: преувеличить, преграда, премудрый, прехорошенький, преобразиться, преградить дорогу, преодолеть. С ПРИ-: привокзальный, пришить пуговицу, пришкольный, приоткрыть дверь, приморский, приклеить, призадуматься.',
+      reviewAnswer:'<b>ПРЕ-:</b> преувеличить, преграда, премудрый, прехорошенький, преобразиться, преградить дорогу, преодолеть.<br><b>ПРИ-:</b> привокзальный, пришить пуговицу, пришкольный, приоткрыть дверь, приморский, приклеить, призадуматься.',
+      rule:'ПРИ- пишется в значении приближения, присоединения (пришить, приклеить), близости (привокзальный, пришкольный, приморский) и неполноты действия (приоткрыть, призадуматься). ПРЕ- пишется в значении «очень» (премудрый, прехорошенький) и близком к «пере-» (преграда, преградить, преодолеть, преобразиться, преувеличить).'
+    },
+    {
+      topic:'punct', tag:'Пунктуация', title:'Запятые в тексте',
+      type:'digits',
+      prompt:'Прочитайте внимательно предложение, знаки препинания не расставлены. Спишите его, поставьте там, где нужно запятые.',
+      hint:'Нажимай на цифры в тексте — они отмечают места для запятых',
+      passage:`Туристы ${pm(1)} отдохнув у костра ${pm(2)} отправились дальше ${pm(3)} и ${pm(4)} несмотря на усталость ${pm(5)} быстро дошли до озера. Однако ${pm(6)} вода в нём оказалась такой холодной ${pm(7)} что никто не решился искупаться. Вечером ${pm(8)} когда солнце уже село ${pm(9)} мы вернулись в лагерь ${pm(10)} усталые и довольные.`,
+      answer:[1,2,4,5,7,8,9,10],
+      explanation:'Запятые нужны на месте цифр <b>1, 2, 4, 5, 7, 8, 9, 10</b>. Получается: «Туристы, отдохнув у костра, отправились дальше и, несмотря на усталость, быстро дошли до озера. Однако вода в нём оказалась такой холодной, что никто не решился искупаться. Вечером, когда солнце уже село, мы вернулись в лагерь, усталые и довольные».',
+      rule:'Запятые 1 и 2 выделяют деепричастный оборот «отдохнув у костра», запятые 4 и 5 — обстоятельство «несмотря на усталость». Запятая 7 стоит перед придаточным следствия с союзом «что», запятые 8 и 9 выделяют придаточное времени «когда солнце уже село». Запятая 10 отделяет обособленное согласованное определение «усталые и довольные». После «Однако» в начале предложения запятая не ставится (цифра 6): здесь это союз «но». Перед «и» между однородными сказуемыми «отправились» и «дошли» запятая не нужна (цифра 3).'
+    },
+    {
+      topic:'spell', tag:'Орфография · О, Ё, Е', title:'О/Ё после шипящих',
+      type:'fill',
+      prompt:'Вставьте пропущенные буквы о – ё в словах:',
+      hint:'Нажимай на пропуск, чтобы выбрать букву: о → ё → е. В части слов пишется буква Е. Задание засчитывается, только если все пропуски заполнены верно.',
+      legend:['о → ё → е'],
+      variants:['о','ё','е'],
+      items:[
+        { t:'Ш{}лковый платок', a:'ё' },
+        { t:'Холщ{}вая сумка', a:'о' },
+        { t:'Груш{}вый сок', a:'е' },
+        { t:'Ж{}сткая подушка', a:'ё' },
+        { t:'Медвеж{}нок', a:'о' },
+        { t:'Деш{}вый костюм', a:'ё' },
+        { t:'Парч{}вое платье', a:'о' },
+        { t:'Плюш{}вый мишка', a:'е' },
+        { t:'Беч{}вка для обуви', a:'ё' },
+        { t:'Кумач{}вая рубаха', a:'о' },
+        { t:'Ситц{}вое платье', a:'е' },
+        { t:'Ч{}тный номер', a:'ё' },
+        { t:'Волч{}нок', a:'о' },
+        { t:'Реч{}вка команды', a:'ё' },
+        { t:'Камыш{}вая крыша', a:'о' },
+        { t:'Глянц{}вый журнал', a:'е' },
+        { t:'Печ{}ная картошка', a:'ё' },
+        { t:'Мыш{}нок', a:'о' },
+        { t:'Туш{}ное мясо', a:'ё' },
+        { t:'Книж{}нка', a:'о' },
+        { t:'Танц{}вать', a:'е' },
+        { t:'Увлеч{}нный читатель', a:'ё' },
+        { t:'Руч{}нка', a:'о' },
+        { t:'Огорч{}нный отец', a:'ё' },
+        { t:'Вещ{}вой мешок', a:'е' },
+        { t:'Он смущ{}н', a:'ё' },
+        { t:'Шапч{}нка', a:'о' },
+        { t:'Ш{}рох в траве', a:'о' },
+        { t:'Дириж{}р', a:'ё' },
+        { t:'Ш{}в на рукаве', a:'о' },
+        { t:'Стаж{}р', a:'ё' },
+        { t:'Ш{}ссе за городом', a:'о' },
+        { t:'Ж{}лудь', a:'ё' },
+        { t:'Ш{}рты для бега', a:'о' },
+        { t:'Ч{}рный', a:'ё' },
+        { t:'Ч{}порный вид', a:'о' },
+        { t:'Ш{}пот', a:'ё' },
+        { t:'Горяч{}', a:'о' },
+        { t:'Уч{}ба', a:'ё' },
+        { t:'Свеж{}', a:'о' },
+        { t:'Зач{}т', a:'ё' },
+        { t:'Трущ{}ба', a:'о' },
+        { t:'Расч{}ска', a:'ё' },
+        { t:'Обж{}ра', a:'о' },
+        { t:'Тренаж{}р', a:'ё' }
+      ],
+      explanation:'В списке встречаются все три буквы: О (холщовая, медвежонок, шорох), Ё (шёлковый, бечёвка, жёлудь) и Е в безударном положении (грушевый, ситцевое, танцевать).',
+      reviewAnswer:'<b>О:</b> холщовая, медвежонок, парчовое, кумачовая, волчонок, камышовая, мышонок, книжонка, ручонка, шапчонка, шорох, шов, шоссе, шорты, чопорный, горячо, свежо, трущоба, обжора.<br><b>Ё:</b> шёлковый, жёсткая, дешёвый, бечёвка, чётный, речёвка, печёная, тушёное, увлечённый, огорчённый, он смущён, дирижёр, стажёр, жёлудь, чёрный, шёпот, учёба, зачёт, расчёска, тренажёр.<br><b>Е:</b> грушевый, плюшевый, ситцевое, глянцевый, танцевать, вещевой.',
+      rule:'После шипящих под ударением пишется О в суффиксах и окончаниях существительных, прилагательных и наречий (медвежонок, парчовый, горячо), но Ё — в корнях слов с чередованием е/ё и в глагольных формах (шёлковый — шелк, ночёвка, увлечённый). В безударном положении пишется Е (грушевый, глянцевый). Запомните слова с О: шов, шорох, шоссе, шорты, крыжовник, трущоба, чащоба, обжора, чопорный. В словах «дирижёр», «стажёр», «тренажёр» пишется Ё.'
+    },
+    {
+      topic:'spell', tag:'Орфография · Н и НН', title:'Н и НН',
+      type:'fill',
+      prompt:'Распределите слова по столбикам',
+      hint:'Нажимай на пропуск, чтобы выбрать: н → нн. Задание засчитывается, только если все слова распределены верно.',
+      legend:['Н','НН'],
+      variants:['н','нн'],
+      items:[
+        { t:'серебря{}ое кольцо', a:'н' },
+        { t:'кожа{}ый портфель', a:'н' },
+        { t:'песча{}ый пляж', a:'н' },
+        { t:'ледя{}ой ветер', a:'н' },
+        { t:'румя{}ые щёки', a:'н' },
+        { t:'ветре{}ый день', a:'н' },
+        { t:'безветре{}ая погода', a:'нн' },
+        { t:'жаре{}ая на масле картошка', a:'нн' },
+        { t:'жаре{}ый картофель', a:'н' },
+        { t:'варё{}ое яйцо', a:'н' },
+        { t:'сваре{}ое яйцо', a:'нн' },
+        { t:'копчё{}ая рыба', a:'н' },
+        { t:'глаже{}ые утюгом брюки', a:'нн' },
+        { t:'штопа{}ый носок', a:'н' },
+        { t:'вяза{}ый свитер', a:'н' },
+        { t:'связа{}ый свитер', a:'нн' },
+        { t:'купле{}ый билет', a:'нн' },
+        { t:'задача реше{}а', a:'н' },
+        { t:'нежда{}ый гость', a:'нн' },
+        { t:'стекля{}ый шар', a:'нн' },
+        { t:'овчи{}ая шуба', a:'нн' },
+        { t:'стари{}ый сундук', a:'нн' },
+        { t:'земля{}ой пол', a:'н' },
+        { t:'асфальтирова{}ая дорога', a:'нн' }
+      ],
+      explanation:'Н: серебряное кольцо, кожаный портфель, песчаный пляж, ледяной ветер, румяные щёки, ветреный день, жареный картофель, варёное яйцо, копчёная рыба, штопаный носок, вязаный свитер, задача решена, земляной пол. НН: безветренная (приставка), жаренная на масле (зависимое слово), сваренное, глаженные утюгом, связанный, купленный, нежданный (исключение), стеклянный (исключение), овчинная, старинный, асфальтированная.',
+      reviewAnswer:'<b>Н:</b> серебряное кольцо, кожаный портфель, песчаный пляж, ледяной ветер, румяные щёки, ветреный день, жареный картофель, варёное яйцо, копчёная рыба, штопаный носок, вязаный свитер, задача решена, земляной пол.<br><b>НН:</b> безветренная погода, жаренная на масле картошка, сваренное яйцо, глаженные утюгом брюки, связанный свитер, купленный билет, нежданный гость, стеклянный шар, овчинная шуба, старинный сундук, асфальтированная дорога.',
+      rule:'Н пишется в отыменных прилагательных с суффиксами -ан-/-ян-/-ин- (кожаный, серебряный, песчаный, ледяной, земляной), в слове-исключении «ветреный» и в прилагательных и причастиях без приставки и зависимых слов, образованных от глаголов несовершенного вида (жареный, варёный, копчёный, штопаный, вязаный). В кратких причастиях — одна Н (задача решена). НН пишется на стыке корня на -н- и суффикса -н- (старинный, овчинная), в словах-исключениях (стеклянный, нежданный), в причастиях с приставкой (сваренный, связанный, купленный), с зависимым словом (жаренная на масле, глаженные утюгом) и на -ованный (асфальтированная). Приставка без- превращает «ветреный» в «безветренный».'
+    },
+    {
+      topic:'reading', tag:'Работа с текстом', title:'Первое предложение',
+      type:'single',
+      passage:READING_TEXT, passageLabel:'Текст',
+      prompt:'Какое из приведённых ниже предложений должно быть первым в этом тексте?',
+      options:[
+        'Стальной каркас намного легче кирпичной кладки, поэтому он позволил зданиям подняться на десятки этажей.',
+        'На протяжении большей части XIX века городские дома в Европе и Америке оставались невысокими.',
+        'Сегодня небоскрёбы из стекла и бетона поднимаются ввысь в десятках городов мира.',
+        'В середине XIX века в крупных городах уже появлялись первые лифты, но пользоваться ими было небезопасно.'
+      ],
+      answer:1,
+      explanation:'Первым должно быть предложение 2: оно вводит исходную ситуацию — городские дома были невысокими, — а следующее предложение показывает перемену: в конце XIX века начали возводить многоэтажные здания. Остальные варианты нарушают логику: 1-й рассказывает о каркасе (об этом речь впереди), 3-й переносит читателя в современность, 4-й говорит о лифтах, о которых в тексте не говорится.',
+      rule:'Первое предложение должно вводить тему и связываться со следующим текстом. Здесь после общего тезиса «дома оставались невысокими» логично идёт рассказ о переменах конца XIX века, а затем — о причинах и каркасной конструкции. Варианты, которые забегают вперёд (о каркасе) или не связаны с текстом (о лифтах, о современности), не подходят.'
+    },
+    {
+      topic:'reading', tag:'Работа с текстом', title:'Пропущенное слово',
+      type:'single',
+      passage:READING_TEXT, passageLabel:'Текст',
+      prompt:'Какое из приведённых ниже слов (сочетаний слов) должно быть на месте пропуска в пятом предложении?',
+      options:['Однако','Даже','Например','Поэтому'],
+      answer:3,
+      explanation:'Нужно «Поэтому»: в 4-м предложении говорится о лёгком и прочном стальном каркасе, а 5-е называет следствие — быстрый рост высоты зданий и их распространение в других странах. «Однако» вносит противопоставление, «например» — пояснение-иллюстрацию, «даже» — усиление; по смыслу они не подходят.',
+      rule:'Слово на месте пропуска выбирается по смыслу и связи с предыдущим предложением. «Поэтому» выражает следствие, «однако» — противопоставление, «например» — пояснение или иллюстрацию, «даже» — усиление. После рассказа о достоинствах каркаса логично именно следствие.'
+    },
+    {
+      topic:'reading', tag:'Работа с текстом', title:'Грамматическая основа',
+      type:'single',
+      passage:READING_TEXT, passageLabel:'Текст',
+      prompt:'Какое сочетание слов является грамматической основой в одном из предложений или в одной из частей сложного предложения текста?',
+      options:[
+        'начали возводить (предложение 1)',
+        'дома строили (предложение 2)',
+        'его держал лёгкий стальной каркас (предложение 4)',
+        'небоскрёбы достигали ста метров и начали появляться (предложение 5)'
+      ],
+      answer:0,
+      explanation:'Грамматическая основа предложения 1 — «начали возводить»: это односоставное неопределённо-личное предложение, главный член которого выражен составным глагольным сказуемым («многоэтажные здания» — дополнение). В варианте 2 «дома» — дополнение (строили что?), основа — «строили». В варианте 3 основа — «каркас держал»: «его» — дополнение, «лёгкий стальной» — определения. В варианте 4 «ста метров» — дополнение при «достигали», основа — «небоскрёбы достигали и начали появляться».',
+      rule:'Грамматическая основа — это подлежащее и сказуемое или один главный член. В односоставном неопределённо-личном предложении главный член — сказуемое, подлежащего нет: «начали возводить». В двусоставном предложении в основу входят только подлежащее и сказуемое, без определений, дополнений и обстоятельств: «каркас держал», «небоскрёбы достигали и начали появляться».'
+    },
+    {
+      topic:'reading', tag:'Работа с текстом', title:'Характеристика предложения',
+      type:'single',
+      passage:READING_TEXT, passageLabel:'Текст',
+      prompt:'Укажите верную характеристику третьего (3) предложения текста.',
+      options:[
+        'сложное бессоюзное',
+        'сложноподчинённое',
+        'простое с однородными членами',
+        'сложное с бессоюзной и союзной подчинительной связью между частями'
+      ],
+      answer:3,
+      explanation:'Предложение 3 — сложное с бессоюзной и союзной подчинительной связью: части «Земля в центре городов дорожала» и «строители были вынуждены искать новые решения» соединены бессоюзно (двоеточие), а придаточное уступки «хотя кирпичные стены по-прежнему считались надёжным материалом» присоединено подчинительным союзом «хотя».',
+      rule:'В сложном предложении с разными видами связи части соединяются по-разному: бессоюзно (с помощью смысла и знаков препинания) и союзной подчинительной связью (подчинительным союзом или союзным словом). Здесь двоеточие связывает две бессоюзные части, а союз «хотя» присоединяет придаточное уступки.'
+    },
+    {
+      topic:'reading', tag:'Работа с текстом', title:'Главная информация',
+      type:'single',
+      passage:RADIO_TEXT, passageLabel:'Текст',
+      prompt:'В каком из приведённых ниже предложений верно передана главная информация, содержащаяся в тексте?',
+      options:[
+        'Промышленные стоки проходят многоступенчатую очистку: сначала удаляют твёрдые примеси, а затем обезвреживают растворённые вредные вещества.',
+        'Чтобы промышленные стоки не загрязняли водоёмы, их очищают от твёрдых примесей и вредных веществ ещё до попадания в реки и озёра.',
+        'Промышленные стоки, попадающие в водоёмы, могут надолго ухудшить качество воды и погубить речных обитателей.',
+        'На многих предприятиях установлены современные очистные сооружения, которые работают без участия человека.'
+      ],
+      answer:1,
+      explanation:'Главная информация текста: промышленные стоки опасны для водоёмов, поэтому их очищают от твёрдых примесей и вредных веществ ещё до попадания в реку или озеро. Это передаёт вариант 2. Вариант 3 называет только причину (опасность стоков), вариант 1 — только этапы очистки без её цели, а вариант 4 добавляет то, чего в тексте нет (сооружения работают без участия человека).',
+      rule:'Главная информация — то, ради чего написан текст: обычно это причина и следствие. Нужно передать обе ключевые мысли: (1) промышленные стоки могут загрязнять водоёмы и (2) поэтому их очищают до попадания в воду. Варианты, которые называют только деталь или добавляют отсутствующие сведения, не подходят.'
+    },
+    {
+      topic:'spell', tag:'Орфография · слитно и раздельно', title:'Слитно или раздельно',
+      type:'multi',
+      prompt:'Укажите варианты ответов, в которых все выделенные слова пишутся РАЗДЕЛЬНО.',
+      options:[
+        'Он <b>(С)НАЧАЛА</b> внимательно прочитал условие задачи, а затем <b>(ТО)ЖЕ</b> самое повторил в тетради.',
+        '<b>(В)ТЕЧЕНИЕ</b> всей ночи шёл дождь, и <b>(В)ПРОДОЛЖЕНИЕ</b> дня вода в реке продолжала прибывать.',
+        '<b>(В)СЛЕДСТВИЕ</b> сильного тумана рейс отменили, и пассажирам пришлось <b>(ТОТ)ЧАС</b> искать другой вариант.',
+        '<b>(НА)ВСТРЕЧУ</b> друзьям он вышел из дома, <b>(ТАК)КАК</b> обещал проводить их до станции.',
+        '<b>(В)СВЯЗИ</b> с ремонтом дороги автобусы пустили <b>(В)ОБХОД</b> повреждённого участка.'
+      ],
+      answer:[1,4],
+      explanation:'Раздельно оба слова пишутся в вариантах 2 и 5: в течение, в продолжение; в связи с, в обход. В варианте 1 «сначала» пишется слитно, а «то же» (самое) — раздельно. В варианте 3 «вследствие» и «тотчас» — слитно. В варианте 4 «навстречу» — слитно (производный предлог), «так как» — раздельно.',
+      rule:'Производные предлоги «в течение», «в продолжение», «в связи с», «в обход» пишутся раздельно. Слитно пишутся производный предлог «вследствие» (= из-за), наречия «сначала», «тотчас» и предлог «навстречу» (= к). Раздельно пишутся указательное местоимение с частицей «то же (самое)» и составной союз «так как».'
+    }
+  ];
+
+  const state = {
+    current: 0,
+    results: [],
+    selection: null,
+    checked: false,
+    startedAt: 0,
+    elapsed: 0,
+    timerId: null
+  };
+
+  const $ = (id) => document.getElementById(id);
+  const screens = { start: $('screen-start'), quiz: $('screen-quiz'), result: $('screen-result') };
+
+  function strip(html){
+    const div = document.createElement('div');
+    div.innerHTML = html;
+    return (div.textContent || '').replace(/\s+/g,' ').trim();
+  }
+  function pad2(n){ return String(n).padStart(2,'0'); }
+  function fmtTime(sec){
+    sec = Math.max(0, Math.floor(sec));
+    return pad2(Math.floor(sec/60)) + ':' + pad2(sec % 60);
+  }
+  function showScreen(name){
+    Object.keys(screens).forEach(k => screens[k].classList.toggle('active', k === name));
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  }
+
+  function startTimer(){
+    clearInterval(state.timerId);
+    state.startedAt = Date.now();
+    state.elapsed = 0;
+    $('timerValue').textContent = '00:00';
+    $('timer').classList.remove('hidden');
+    state.timerId = setInterval(() => {
+      state.elapsed = (Date.now() - state.startedAt) / 1000;
+      $('timerValue').textContent = fmtTime(state.elapsed);
+    }, 250);
+  }
+  function stopTimer(){
+    clearInterval(state.timerId);
+    state.timerId = null;
+    state.elapsed = state.startedAt ? (Date.now() - state.startedAt) / 1000 : 0;
+  }
+
+  function startQuiz(){
+    stopTimer();
+    state.current = 0;
+    state.results = [];
+    state.selection = null;
+    state.checked = false;
+    state.elapsed = 0;
+    $('review').open = false;
+    $('confetti').style.display = 'none';
+    showScreen('quiz');
+    startTimer();
+    updateHeader();
+    renderQuestion();
+  }
+
+  function updateHeader(){
+    const q = QUESTIONS[state.current];
+    $('qCounter').textContent = `Вопрос ${state.current + 1} из ${QUESTIONS.length}`;
+    $('qTopicMeta').textContent = q.tag;
+    const pct = Math.round(((state.current + 1) / QUESTIONS.length) * 100);
+    $('progressFill').style.width = pct + '%';
+    $('progressBar').setAttribute('aria-valuenow', String(state.current + 1));
+  }
+
+  function passageBlock(q){
+    if (!q.passage) return '';
+    const label = q.passageLabel ? `<div class="passage-label">${q.passageLabel}</div>` : '';
+    if (q.type === 'digits') {
+      return `<div class="passage digits-passage"><div class="digits-text">${q.passage}</div></div>`;
+    }
+    return `<div class="passage">${label}<div class="passage-text">${q.passage}</div></div>`;
+  }
+
+  function hasSelection(q){
+    if (q.type === 'single') return state.selection !== null;
+    if (q.type === 'fill') return state.selection.length > 0 && state.selection.every(v => v !== null);
+    return state.selection && state.selection.size > 0;
+  }
+
+  function syncMainBtn(){
+    const btn = $('mainBtn');
+    if (!btn || state.checked) return;
+    btn.disabled = !hasSelection(QUESTIONS[state.current]);
+  }
+
+  function renderFillFlow(q){
+    return `<div class="fill-flow${q.items.length > 25 ? ' dense' : ''}" id="fillFlow">` + q.items.map((it, i) => {
+      const parts = it.t.split('{}');
+      let token = '';
+      parts.forEach((part, g) => {
+        token += part;
+        if (g < parts.length - 1) {
+          token += `<button type="button" class="fill-slot" data-item="${i}" data-gap="${g}" aria-label="Пропуск">?</button>`;
+        }
+      });
+      return `<span class="fill-token" data-token="${i}">${token}${i < q.items.length - 1 ? ',' : ''}</span>`;
+    }).join(' ') + `</div>`;
+  }
+
+  function renderQuestion(){
+    const q = QUESTIONS[state.current];
+    state.checked = false;
+    if (q.type === 'single') state.selection = null;
+    else if (q.type === 'fill') state.selection = new Array(q.items.length).fill(null);
+    else state.selection = new Set();
+
+    const card = $('questionCard');
+    let html = '';
+    html += `<div class="q-top"><span class="topic-tag">${q.tag}</span><span class="q-index">№ ${pad2(state.current + 1)}</span></div>`;
+    if (q.passage && q.type !== 'digits') html += passageBlock(q);
+    html += `<h2 class="q-prompt">${q.prompt}</h2>`;
+    if (q.type === 'multi') html += `<p class="q-hint">Можно выбрать несколько вариантов</p>`;
+    if (q.type === 'digits') html += `<p class="q-hint">${q.hint || 'Нажимай на цифры в тексте — они отмечают места для запятых'}</p>`;
+    if (q.type === 'fill') {
+      html += `<p class="q-hint">${q.hint}</p>`;
+      if (q.legend && q.legend.length) {
+        html += `<div class="fill-legend">${q.legend.map(x => `<span>${x}</span>`).join('')}</div>`;
+      }
+      html += renderFillFlow(q);
+      html += `<div class="fill-progress">Заполнено: <b id="fillCount">0</b> из ${q.items.length}</div>`;
+    }
+    if (q.passage && q.type === 'digits') html += passageBlock(q);
+    if (q.options) {
+      html += `<div class="options${q.type === 'multi' ? ' is-multi' : ''}" id="options">`;
+      q.options.forEach((opt, i) => {
+        html += `<button type="button" class="option" data-index="${i}">
+          <span class="opt-mark" aria-hidden="true">${NUM[i]}</span>
+          <span class="opt-body">${opt}</span>
+          <span class="opt-status" aria-hidden="true"></span>
+        </button>`;
+      });
+      html += `</div>`;
+    }
+    html += `<div id="feedbackSlot" aria-live="polite"></div>`;
+    html += `<div class="actions"><button type="button" class="btn btn-accent" id="mainBtn" disabled>Проверить ответ</button></div>`;
+    card.innerHTML = html;
+    card.classList.remove('swap');
+    void card.offsetWidth;
+    card.classList.add('swap');
+
+    card.querySelectorAll('.option').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (state.checked) return;
+        const i = Number(btn.dataset.index);
+        if (q.type === 'single') {
+          state.selection = i;
+          card.querySelectorAll('.option').forEach((b, bi) => {
+            b.classList.toggle('selected', bi === i);
+            b.setAttribute('aria-pressed', bi === i ? 'true' : 'false');
+          });
+        } else {
+          if (state.selection.has(i)) state.selection.delete(i); else state.selection.add(i);
+          const on = state.selection.has(i);
+          btn.classList.toggle('selected', on);
+          btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        }
+        syncMainBtn();
+      });
+    });
+
+    if (q.type === 'digits') {
+      card.querySelectorAll('.pos-mark').forEach(mark => {
+        mark.addEventListener('click', () => {
+          if (state.checked) return;
+          const pos = Number(mark.dataset.pos);
+          if (state.selection.has(pos)) state.selection.delete(pos); else state.selection.add(pos);
+          mark.classList.toggle('selected', state.selection.has(pos));
+          syncMainBtn();
+        });
+      });
+    }
+
+    if (q.type === 'fill') {
+      const cycle = [null].concat(q.variants);
+      card.querySelectorAll('.fill-slot').forEach(slot => {
+        slot.addEventListener('click', () => {
+          if (state.checked) return;
+          const i = Number(slot.dataset.item);
+          const cur = state.selection[i];
+          const next = cycle[(cycle.indexOf(cur) + 1) % cycle.length];
+          state.selection[i] = next;
+          card.querySelectorAll(`.fill-slot[data-item="${i}"]`).forEach(s => {
+            s.textContent = next == null ? '?' : next;
+            s.classList.toggle('is-set', next != null);
+          });
+          const fc = $('fillCount');
+          if (fc) fc.textContent = String(state.selection.filter(v => v != null).length);
+          syncMainBtn();
+        });
+      });
+    }
+
+    $('mainBtn').addEventListener('click', () => {
+      if (state.checked) nextQuestion(); else checkAnswer();
+    });
+  }
+
+  function isCorrectSelection(q){
+    if (q.type === 'single') return state.selection === q.answer;
+    if (q.type === 'fill') {
+      return q.items.every((it, i) => {
+        const accepted = Array.isArray(it.a) ? it.a : [it.a];
+        return state.selection[i] != null && accepted.includes(state.selection[i]);
+      });
+    }
+    const sel = Array.from(state.selection).map(Number).sort((a,b) => a - b);
+    const ans = q.answer.slice().sort((a,b) => a - b);
+    return sel.length === ans.length && sel.every((v, i) => v === ans[i]);
+  }
+
+  function fillHighlight(it, v){
+    const parts = it.t.split('{}');
+    return parts.map((p, i) => p + (i < parts.length - 1 ? `<span class="ans-letter">${v}</span>` : '')).join('');
+  }
+
+  function wordWithGap(it, val, kind){
+    const v = val == null ? '…' : val;
+    const parts = it.t.split('{}');
+    return parts.map((p, i) => p + (i < parts.length - 1 ? `<span class="corr-gap ${kind === 'right' ? 'right' : ''}">${v}</span>` : '')).join('');
+  }
+
+  function answerText(q, full){
+    if (q.type === 'single') return `${q.answer + 1}) ${strip(q.options[q.answer])}`;
+    if (q.type === 'multi') {
+      if (full) return q.answer.map(i => `${i + 1}) ${strip(q.options[i])}`).join('; ');
+      return q.answer.map(i => i + 1).join(', ');
+    }
+    if (q.type === 'digits') return q.answer.join(', ');
+    if (q.type === 'fill') {
+      if (q.reviewAnswer) return q.reviewAnswer;
+      return q.items.map(it => fillHighlight(it, Array.isArray(it.a) ? it.a[0] : it.a)).join(', ');
+    }
+    return '';
+  }
+
+  function buildFeedback(q, correct){
+    const head = `<div class="fb-icon" aria-hidden="true">${correct ? '✓' : '✗'}</div>
+      <div class="fb-body">
+        <div class="fb-title">${correct ? 'Верно!' : 'Неверно'}</div>`;
+    const rule = `<div class="fb-rule"><span class="fb-rule-label">Правило · почему так</span>${q.rule}</div></div>`;
+    if (q.type === 'fill') {
+      return head + (correct ? '' : '<div class="fb-answer"></div>') + rule;
+    }
+    const ans = correct ? '' : `<div class="fb-answer">Правильный ответ: ${answerText(q, false)}</div>`;
+    return head + ans + `<div class="fb-text">${q.explanation}</div>` + rule;
+  }
+
+  function checkAnswer(){
+    const q = QUESTIONS[state.current];
+    const card = $('questionCard');
+    const correct = isCorrectSelection(q);
+    let fillInfo = null;
+
+    if (q.options) {
+      card.querySelectorAll('.option').forEach((btn, i) => {
+        btn.disabled = true;
+        const selected = q.type === 'single' ? state.selection === i : state.selection.has(i);
+        const isAns = q.type === 'single' ? q.answer === i : q.answer.includes(i);
+        const status = btn.querySelector('.opt-status');
+        btn.classList.remove('selected');
+        if (isAns) {
+          btn.classList.add('correct');
+          if (!selected && q.type === 'multi') btn.classList.add('missed');
+          status.textContent = '✓';
+        } else if (selected) {
+          btn.classList.add('wrong');
+          status.textContent = '✗';
+        }
+      });
+    } else if (q.type === 'digits') {
+      card.querySelectorAll('.pos-mark').forEach(mark => {
+        mark.disabled = true;
+        mark.classList.remove('selected');
+        const pos = Number(mark.dataset.pos);
+        if (q.answer.includes(pos)) mark.classList.add('is-correct');
+        else if (state.selection.has(pos)) mark.classList.add('is-wrong');
+      });
+    } else if (q.type === 'fill') {
+      let ok = 0;
+      const wrong = [];
+      q.items.forEach((it, i) => {
+        const val = state.selection[i];
+        const accepted = Array.isArray(it.a) ? it.a : [it.a];
+        const good = val != null && accepted.includes(val);
+        if (good) ok += 1; else wrong.push({ i, it, val });
+        card.querySelectorAll(`.fill-slot[data-item="${i}"]`).forEach(s => {
+          s.disabled = true;
+          s.classList.remove('is-set');
+          s.textContent = good ? val : accepted[0];
+          s.classList.add(good ? 'is-correct' : 'is-wrong');
+        });
+        const token = card.querySelector(`.fill-token[data-token="${i}"]`);
+        if (token) token.classList.toggle('is-wrong-token', !good);
+      });
+      fillInfo = { ok, total: q.items.length, wrong };
+    }
+
+    state.checked = true;
+
+    const storedSelection = q.type === 'single'
+      ? state.selection
+      : q.type === 'fill'
+        ? state.selection.slice()
+        : Array.from(state.selection).map(Number).sort((a,b) => a - b);
+    state.results[state.current] = { selected: storedSelection, isCorrect: correct };
+
+    const fb = document.createElement('div');
+    fb.className = 'feedback ' + (correct ? 'ok' : 'bad');
+    if (q.type === 'fill') {
+      const wrongHtml = fillInfo.wrong.length ? `<div class="fb-corrections">
+        <div class="fb-corrections-title">Исправь ошибки</div>
+        ${fillInfo.wrong.map(({ it, val }) => `<div class="corr-item"><span class="corr-wrong">${wordWithGap(it, val, 'wrong')}</span><span class="corr-arrow">→</span><span class="corr-right">${wordWithGap(it, Array.isArray(it.a) ? it.a[0] : it.a, 'right')}</span></div>`).join('')}
+      </div>` : '';
+      fb.innerHTML = `<div class="fb-icon" aria-hidden="true">${correct ? '✓' : '✗'}</div>
+        <div class="fb-body">
+          <div class="fb-title">${correct ? 'Верно!' : 'Неверно'}</div>
+          <div class="fb-answer">Заполнено верно: ${fillInfo.ok} из ${fillInfo.total}</div>
+          ${wrongHtml}
+          <div class="fb-text">${q.explanation}</div>
+          <div class="fb-rule"><span class="fb-rule-label">Правило · почему так</span>${q.rule}</div>
+        </div>`;
+    } else {
+      fb.innerHTML = buildFeedback(q, correct);
+    }
+    $('feedbackSlot').appendChild(fb);
+
+    const btn = $('mainBtn');
+    btn.disabled = false;
+    btn.textContent = state.current === QUESTIONS.length - 1 ? 'Показать результат' : 'Следующий вопрос →';
+
+    setTimeout(() => {
+      try { fb.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } catch(e) {}
+    }, 60);
+  }
+
+  function nextQuestion(){
+    if (state.current >= QUESTIONS.length - 1) {
+      finishQuiz();
+      return;
+    }
+    state.current += 1;
+    updateHeader();
+    renderQuestion();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function getVerdict(score, total){
+    if (score === total) return { title:'Безупречно!', sub:'15 из 15 — ни одной ошибки. Похоже, русский язык тебе точно не враг.' };
+    if (score >= 13) return { title:'Отлично!', sub:'Язык чувствуется уверенно: до идеала рукой подать.' };
+    if (score >= 10) return { title:'Хороший результат!', sub:'Большая часть заданий позади. Загляни в разбор ошибок — и будет ещё лучше.' };
+    if (score >= 7) return { title:'Неплохо!', sub:'База есть, а разбор ошибок подскажет, что стоит подтянуть.' };
+    return { title:'Есть куда расти', sub:'Главное — не сдаваться: разбор ошибок уже под рукой.' };
+  }
+
+  function finishQuiz(){
+    stopTimer();
+    $('timer').classList.add('hidden');
+
+    const total = QUESTIONS.length;
+    const score = state.results.filter(r => r && r.isCorrect).length;
+    const pct = Math.round((score / total) * 100);
+    const verdict = getVerdict(score, total);
+
+    $('verdictTitle').textContent = verdict.title;
+    $('verdictSub').textContent = verdict.sub;
+    $('ringScore').textContent = String(score);
+    $('statCorrect').textContent = `${score} из ${total}`;
+    $('statPct').textContent = pct + '%';
+    $('statTime').textContent = fmtTime(state.elapsed);
+
+    $('ringFg').style.transition = 'none';
+    $('ringFg').style.strokeDasharray = RING_C.toFixed(2);
+    $('ringFg').style.strokeDashoffset = RING_C.toFixed(2);
+
+    const bd = $('breakdown');
+    bd.innerHTML = '';
+    const rows = [];
+    TOPICS.forEach(topic => {
+      const qs = QUESTIONS.filter(q => q.topic === topic.key);
+      if (!qs.length) return;
+      let ok = 0;
+      qs.forEach(q => {
+        const idx = QUESTIONS.indexOf(q);
+        if (state.results[idx] && state.results[idx].isCorrect) ok += 1;
+      });
+      const row = document.createElement('div');
+      row.className = 'bd-row';
+      row.innerHTML = `<div class="bd-head"><span>${topic.name}</span><span>${ok} / ${qs.length}</span></div>
+        <div class="bd-track"><div class="bd-fill"></div></div>`;
+      bd.appendChild(row);
+      rows.push({ el: row.querySelector('.bd-fill'), width: Math.round((ok / qs.length) * 100) });
+    });
+
+    const rv = $('reviewList');
+    rv.innerHTML = '';
+    QUESTIONS.forEach((q, i) => {
+      const r = state.results[i] || { isCorrect:false };
+      const item = document.createElement('div');
+      item.className = 'rv-item ' + (r.isCorrect ? 'ok' : 'bad');
+      item.innerHTML = `<div class="rv-head">
+          <span class="rv-num">${pad2(i + 1)}</span>
+          <span class="rv-title">${q.title}</span>
+          <span class="rv-mark" aria-label="${r.isCorrect ? 'верно' : 'неверно'}">${r.isCorrect ? '✓' : '✗'}</span>
+        </div>
+        <div class="rv-answer"><b>Правильный ответ:</b> ${answerText(q, true)}</div>
+        <div class="rv-exp">${q.explanation}</div>
+        <div class="rv-rule"><span class="rv-rule-label">Почему так</span>${q.rule}</div>`;
+      rv.appendChild(item);
+    });
+
+    $('shareBtn').textContent = 'Поделиться результатом';
+    $('review').open = false;
+    showScreen('result');
+
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        $('ringFg').style.transition = '';
+        $('ringFg').style.strokeDashoffset = (RING_C * (1 - score / total)).toFixed(2);
+        rows.forEach(r => { r.el.style.width = r.width + '%'; });
+      });
+    });
+
+    if (score >= total - 2) launchConfetti();
+  }
+
+  async function copyText(text){
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(text);
+        return true;
+      }
+    } catch(e) {}
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '0';
+      ta.style.left = '0';
+      ta.style.opacity = '0';
+      ta.style.fontSize = '16px';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      const ok = document.execCommand('copy');
+      ta.remove();
+      return ok;
+    } catch(e) {
+      return false;
+    }
+  }
+
+  async function shareResult(){
+    const total = QUESTIONS.length;
+    const score = state.results.filter(r => r && r.isCorrect).length;
+    const url = location.href.split('#')[0];
+    const title = 'Тест по русскому языку — вариант 2';
+    const text = `Мой результат в тесте по русскому языку (вариант 2) — ${score} из ${total}. Попробуй и ты!`;
+    if (navigator.share) {
+      try {
+        await navigator.share({ title, text, url });
+        return;
+      } catch(e) {
+        if (e && e.name === 'AbortError') return;
+      }
+    }
+    const btn = $('shareBtn');
+    const ok = await copyText(text + ' ' + url);
+    if (ok) {
+      btn.textContent = 'Скопировано ✓';
+      setTimeout(() => { btn.textContent = 'Поделиться результатом'; }, 2200);
+    } else {
+      btn.textContent = 'Не удалось скопировать';
+      setTimeout(() => { btn.textContent = 'Поделиться результатом'; }, 2200);
+    }
+  }
+
+  function launchConfetti(){
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const canvas = $('confetti');
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const W = window.innerWidth, H = window.innerHeight;
+    canvas.width = W * dpr; canvas.height = H * dpr;
+    canvas.style.display = 'block';
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const colors = ['#8a2f4b','#d8a24a','#277a4b','#e7b7c5','#6b5b95','#c06a86'];
+    const parts = [];
+    for (let i = 0; i < 110; i++) {
+      parts.push({
+        x: Math.random() * W,
+        y: -30 - Math.random() * H * 0.5,
+        vx: (Math.random() - 0.5) * 2.6,
+        vy: 2.2 + Math.random() * 3.6,
+        g: 0.028 + Math.random() * 0.03,
+        w: 6 + Math.random() * 6,
+        h: 9 + Math.random() * 9,
+        rot: Math.random() * Math.PI * 2,
+        vr: (Math.random() - 0.5) * 0.22,
+        sway: Math.random() * Math.PI * 2,
+        swaySpeed: 0.03 + Math.random() * 0.04,
+        color: colors[Math.floor(Math.random() * colors.length)],
+        shape: Math.random() > 0.3 ? 'rect' : 'circle'
+      });
+    }
+    const start = performance.now();
+    const duration = 3800;
+    let last = start;
+    function frame(now){
+      const t = now - start;
+      const dt = Math.min(40, now - last) / 16.67;
+      last = now;
+      ctx.clearRect(0, 0, W, H);
+      parts.forEach(p => {
+        p.sway += p.swaySpeed * dt;
+        p.vy += p.g * dt;
+        p.x += (p.vx + Math.sin(p.sway) * 1.15) * dt;
+        p.y += p.vy * dt;
+        p.rot += p.vr * dt;
+        ctx.save();
+        ctx.globalAlpha = Math.max(0, Math.min(0.9, (duration - t) / 700));
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rot);
+        ctx.fillStyle = p.color;
+        if (p.shape === 'rect') ctx.fillRect(-p.w/2, -p.h/2, p.w, p.h);
+        else { ctx.beginPath(); ctx.arc(0, 0, p.w/1.8, 0, Math.PI * 2); ctx.fill(); }
+        ctx.restore();
+      });
+      if (t < duration) {
+        requestAnimationFrame(frame);
+      } else {
+        ctx.clearRect(0, 0, W, H);
+        canvas.style.display = 'none';
+      }
+    }
+    requestAnimationFrame(frame);
+  }
+
+  $('startBtn').addEventListener('click', startQuiz);
+  $('retryBtn').addEventListener('click', startQuiz);
+  $('shareBtn').addEventListener('click', shareResult);
+})();
+</script>
+</body>
+</html>
